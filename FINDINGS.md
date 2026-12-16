@@ -52,4 +52,6 @@ Seen: world space type 1, or 5 when passed true. Not confirmed.
 
 ## Sent upstream
 
-(none yet)
+| Finding | Pull request | Status |
+|---|---|---|
+| ProcessLists: members from `numberHighActors` on sit 8 bytes later in 1.16.244 (issue [#57](https://github.com/libxse/commonlibsf/issues/57)) | [#59](https://github.com/libxse/commonlibsf/pull/59), branch `fix/processlists-offsets-v2` | Merged 2026-12-02 |
